@@ -1,0 +1,21 @@
+{
+  "name": "agent-harness-lab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "demo": "npm run build && node dist/src/cli.js agent",
+    "agent": "npm run build && node --env-file-if-exists=.env dist/src/cli.js agent",
+    "eval": "npm run build && node --env-file-if-exists=.env dist/src/cli.js eval"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  }
+}
