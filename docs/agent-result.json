@@ -1,0 +1,234 @@
+{
+  "status": "passed",
+  "reason": "verified",
+  "answer": "{\"runId\":\"run-b\",\"accuracy\":0.88,\"citations\":[\"run-b\"]}",
+  "verification": {
+    "passed": true,
+    "reason": "Selection, accuracy, and observed citation match the records."
+  },
+  "modelCalls": 3,
+  "toolCalls": 5,
+  "repairs": 0,
+  "cleanup": "closed",
+  "trace": [
+    {
+      "sequence": 1,
+      "elapsedMs": 0.43,
+      "type": "environment_open",
+      "data": {}
+    },
+    {
+      "sequence": 2,
+      "elapsedMs": 1.12,
+      "type": "model_request",
+      "data": {
+        "step": 1,
+        "messages": 2,
+        "characters": 537
+      }
+    },
+    {
+      "sequence": 3,
+      "elapsedMs": 1.39,
+      "type": "model_response",
+      "data": {
+        "step": 1,
+        "response": {
+          "kind": "tools",
+          "calls": [
+            {
+              "id": "fixture-1",
+              "name": "list_runs",
+              "arguments": "{}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sequence": 4,
+      "elapsedMs": 1.66,
+      "type": "tool_result",
+      "data": {
+        "callId": "fixture-1",
+        "name": "list_runs",
+        "args": {},
+        "ok": true,
+        "value": [
+          {
+            "id": "run-a",
+            "status": "completed"
+          },
+          {
+            "id": "run-b",
+            "status": "completed"
+          },
+          {
+            "id": "run-c",
+            "status": "failed"
+          },
+          {
+            "id": "run-d",
+            "status": "completed"
+          }
+        ]
+      }
+    },
+    {
+      "sequence": 5,
+      "elapsedMs": 1.71,
+      "type": "model_request",
+      "data": {
+        "step": 2,
+        "messages": 4,
+        "characters": 905
+      }
+    },
+    {
+      "sequence": 6,
+      "elapsedMs": 1.88,
+      "type": "model_response",
+      "data": {
+        "step": 2,
+        "response": {
+          "kind": "tools",
+          "calls": [
+            {
+              "id": "fixture-2",
+              "name": "read_run",
+              "arguments": "{\"id\":\"run-a\"}"
+            },
+            {
+              "id": "fixture-3",
+              "name": "read_run",
+              "arguments": "{\"id\":\"run-b\"}"
+            },
+            {
+              "id": "fixture-4",
+              "name": "read_run",
+              "arguments": "{\"id\":\"run-c\"}"
+            },
+            {
+              "id": "fixture-5",
+              "name": "read_run",
+              "arguments": "{\"id\":\"run-d\"}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sequence": 7,
+      "elapsedMs": 2.16,
+      "type": "tool_result",
+      "data": {
+        "callId": "fixture-2",
+        "name": "read_run",
+        "args": {
+          "id": "run-a"
+        },
+        "ok": true,
+        "value": {
+          "id": "run-a",
+          "status": "completed",
+          "accuracy": 0.81,
+          "notes": "Synthetic experiment with the initial configuration."
+        }
+      }
+    },
+    {
+      "sequence": 8,
+      "elapsedMs": 2.27,
+      "type": "tool_result",
+      "data": {
+        "callId": "fixture-3",
+        "name": "read_run",
+        "args": {
+          "id": "run-b"
+        },
+        "ok": true,
+        "value": {
+          "id": "run-b",
+          "status": "completed",
+          "accuracy": 0.88,
+          "notes": "Synthetic experiment with the second configuration."
+        }
+      }
+    },
+    {
+      "sequence": 9,
+      "elapsedMs": 2.36,
+      "type": "tool_result",
+      "data": {
+        "callId": "fixture-4",
+        "name": "read_run",
+        "args": {
+          "id": "run-c"
+        },
+        "ok": true,
+        "value": {
+          "id": "run-c",
+          "status": "failed",
+          "accuracy": 0.99,
+          "notes": "Incomplete synthetic experiment; not eligible for selection."
+        }
+      }
+    },
+    {
+      "sequence": 10,
+      "elapsedMs": 2.48,
+      "type": "tool_result",
+      "data": {
+        "callId": "fixture-5",
+        "name": "read_run",
+        "args": {
+          "id": "run-d"
+        },
+        "ok": true,
+        "value": {
+          "id": "run-d",
+          "status": "completed",
+          "accuracy": 0.84,
+          "notes": "Synthetic experiment with the third configuration."
+        }
+      }
+    },
+    {
+      "sequence": 11,
+      "elapsedMs": 2.54,
+      "type": "model_request",
+      "data": {
+        "step": 3,
+        "messages": 9,
+        "characters": 2113
+      }
+    },
+    {
+      "sequence": 12,
+      "elapsedMs": 2.73,
+      "type": "model_response",
+      "data": {
+        "step": 3,
+        "response": {
+          "kind": "answer",
+          "text": "{\"runId\":\"run-b\",\"accuracy\":0.88,\"citations\":[\"run-b\"]}"
+        }
+      }
+    },
+    {
+      "sequence": 13,
+      "elapsedMs": 2.96,
+      "type": "verification",
+      "data": {
+        "passed": true,
+        "reason": "Selection, accuracy, and observed citation match the records."
+      }
+    },
+    {
+      "sequence": 14,
+      "elapsedMs": 3.01,
+      "type": "environment_closed",
+      "data": {}
+    }
+  ]
+}

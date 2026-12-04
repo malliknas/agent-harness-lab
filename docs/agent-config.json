@@ -1,0 +1,11 @@
+{
+  "command": "agent",
+  "provider": "fixture",
+  "model": "fixture-agent",
+  "node": "v24.19.0",
+  "dataset": "fixtures/experiments.json",
+  "datasetSha256": "d8835f90a285126cddf8cafa6260063607dccd236c55e0dbb8e962cc72d0fc6a",
+  "timeoutMs": 30000,
+  "maxSteps": 8,
+  "maxTools": 12
+}

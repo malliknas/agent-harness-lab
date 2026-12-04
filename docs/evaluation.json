@@ -1,0 +1,41 @@
+{
+  "model": "fixture-responses",
+  "rows": [
+    {
+      "id": "arithmetic",
+      "answer": "12",
+      "score": 1,
+      "passed": true,
+      "elapsedMs": 0.67
+    },
+    {
+      "id": "exact-word",
+      "answer": "CONTEXT",
+      "score": 1,
+      "passed": true,
+      "elapsedMs": 0.08
+    },
+    {
+      "id": "concept-coverage",
+      "answer": "tools context",
+      "score": 0.8,
+      "passed": false,
+      "elapsedMs": 0.09
+    },
+    {
+      "id": "exact-format",
+      "answer": "data set",
+      "score": 0,
+      "passed": false,
+      "elapsedMs": 0.05
+    }
+  ],
+  "summary": {
+    "total": 4,
+    "passed": 2,
+    "failed": 2,
+    "errors": 0,
+    "passRate": 0.5,
+    "meanScore": 0.7
+  }
+}

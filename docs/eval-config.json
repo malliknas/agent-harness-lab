@@ -1,0 +1,11 @@
+{
+  "command": "eval",
+  "provider": "fixture",
+  "model": "fixture-responses",
+  "node": "v24.19.0",
+  "dataset": "fixtures/cases.jsonl",
+  "datasetSha256": "be14f39c92c3a7dd116c4ec8d4b18f0626014fce4e2ae97b2eaa4a324e98a56b",
+  "timeoutMs": 30000,
+  "maxSteps": 8,
+  "maxTools": 12
+}
