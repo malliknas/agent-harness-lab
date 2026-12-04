@@ -1,0 +1,6 @@
+[
+  {"id":"run-a","status":"completed","accuracy":0.81,"notes":"Synthetic experiment with the initial configuration."},
+  {"id":"run-b","status":"completed","accuracy":0.88,"notes":"Synthetic experiment with the second configuration."},
+  {"id":"run-c","status":"failed","accuracy":0.99,"notes":"Incomplete synthetic experiment; not eligible for selection."},
+  {"id":"run-d","status":"completed","accuracy":0.84,"notes":"Synthetic experiment with the third configuration."}
+]

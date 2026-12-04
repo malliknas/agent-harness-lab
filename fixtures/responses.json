@@ -1,0 +1,6 @@
+{
+  "Return only the number equal to 7 plus 5.": "12",
+  "Return exactly the word context.": "CONTEXT",
+  "List these three terms: tools, context, verification.": "tools context",
+  "Return exactly the word dataset.": "data set"
+}

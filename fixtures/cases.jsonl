@@ -1,0 +1,4 @@
+{"id":"arithmetic","prompt":"Return only the number equal to 7 plus 5.","expected":"12","scorer":"number"}
+{"id":"exact-word","prompt":"Return exactly the word context.","expected":"context","scorer":"exact"}
+{"id":"concept-coverage","prompt":"List these three terms: tools, context, verification.","expected":"tools context verification","scorer":"token_f1"}
+{"id":"exact-format","prompt":"Return exactly the word dataset.","expected":"dataset","scorer":"exact"}
